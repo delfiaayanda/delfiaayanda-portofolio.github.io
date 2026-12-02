@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 300" width="100%" height="100%">
+  <defs>
+    <style>
+      .bg { fill: #f8fafc; }
+      .box { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.5; rx: 10; }
+      .box-dark { fill: #1e293b; stroke: #1e293b; stroke-width: 1.5; rx: 10; }
+      .box-teal { fill: #f0fdfa; stroke: #0d9488; stroke-width: 1.5; rx: 10; }
+      .title { font-family: Inter, system-ui, sans-serif; font-size: 13px; font-weight: 700; fill: #0f172a; }
+      .title-w { font-family: Inter, system-ui, sans-serif; font-size: 13px; font-weight: 700; fill: #ffffff; }
+      .sub { font-family: Inter, system-ui, sans-serif; font-size: 11px; fill: #475569; }
+      .sub-w { font-family: Inter, system-ui, sans-serif; font-size: 11px; fill: #cbd5e1; }
+      .badge { font-family: monospace; font-size: 10px; font-weight: 700; fill: #0f766e; }
+      .arrow { stroke: #64748b; stroke-width: 2; fill: none; marker-end: url(#arrowhead2); }
+    </style>
+    <marker id="arrowhead2" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#64748b"/>
+    </marker>
+  </defs>
+  <rect class="bg" width="880" height="300" rx="12"/>
+  <text x="28" y="34" class="title" font-size="14">TABLEAU INSIGHT RETURN &amp; ROTATE REPORT AUTOMATION (PYTHON + SELENIUM)</text>
+  <text x="28" y="52" class="sub">Scheduled 07:00 Daily Extraction • Keyring Credential Security • Headless Crosstab Export • UTF-16 &amp; Forward-Fill Normalization</text>
+
+  <rect x="28" y="76" width="190" height="145" class="box-dark"/>
+  <text x="44" y="100" class="badge" style="fill:#5eead4">01 · TRIGGER &amp; AUTH</text>
+  <text x="44" y="122" class="title-w">Task Scheduler 07:00</text>
+  <text x="44" y="142" class="sub-w">• Windows Task Scheduler</text>
+  <text x="44" y="160" class="sub-w">• Keyring Credential Vault</text>
+  <text x="44" y="178" class="sub-w">• Persistent Chrome Profile</text>
+  <text x="44" y="196" class="sub-w">• 2-Step SSO Auto-Login</text>
+
+  <line x1="218" y1="148" x2="246" y2="148" class="arrow"/>
+
+  <rect x="250" y="76" width="190" height="145" class="box"/>
+  <text x="266" y="100" class="badge">02 · HEADLESS CROSSTAB</text>
+  <text x="266" y="122" class="title">Insight ReturnRotate</text>
+  <text x="266" y="142" class="sub">• --headless --crosstab</text>
+  <text x="266" y="160" class="sub">• All Status Detail sheet</text>
+  <text x="266" y="178" class="sub">• Persentase By Week</text>
+  <text x="266" y="196" class="sub">• Dedicated _bg profile</text>
+
+  <line x1="440" y1="148" x2="468" y2="148" class="arrow"/>
+
+  <rect x="472" y="76" width="185" height="145" class="box-teal"/>
+  <text x="488" y="100" class="badge">03 · PANDAS CLEANUP</text>
+  <text x="488" y="122" class="title">Data Normalization</text>
+  <text x="488" y="142" class="sub">• UTF-16 TSV &amp; .xlsx parse</text>
+  <text x="488" y="160" class="sub">• df.ffill() merged headers</text>
+  <text x="488" y="178" class="sub">• SLA aging calculation</text>
+  <text x="488" y="196" class="sub">• Return Ratio &lt;2.49% flag</text>
+
+  <line x1="657" y1="148" x2="685" y2="148" class="arrow"/>
+
+  <rect x="689" y="76" width="163" height="145" class="box"/>
+  <text x="705" y="100" class="badge">04 · OPS READINESS</text>
+  <text x="705" y="122" class="title">Pre-Shift SLA Report</text>
+  <text x="705" y="142" class="sub">• Ready before 09:10</text>
+  <text x="705" y="160" class="sub">• Store-to-DC tracking</text>
+  <text x="705" y="178" class="sub">• Retur Generator feed</text>
+  <text x="705" y="196" class="sub">• Zero manual download</text>
+
+  <rect x="28" y="240" width="824" height="40" rx="8" fill="#e2e8f0"/>
+  <text x="48" y="264" class="title" font-size="12">OPERATIONAL IMPACT:  Automated Daily 07:00 Extraction   |   Zero Plaintext Passwords (Keyring)   |   Real-Time Return SLA Tracking</text>
+</svg>

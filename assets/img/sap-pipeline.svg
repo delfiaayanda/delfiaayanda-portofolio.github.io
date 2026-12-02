@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 300" width="100%" height="100%">
+  <defs>
+    <style>
+      .bg { fill: #f8fafc; }
+      .box { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.5; rx: 10; }
+      .box-accent { fill: #0f172a; stroke: #0f172a; stroke-width: 1.5; rx: 10; }
+      .box-teal { fill: #f0fdfa; stroke: #0d9488; stroke-width: 1.5; rx: 10; }
+      .title { font-family: Inter, system-ui, sans-serif; font-size: 13px; font-weight: 700; fill: #0f172a; }
+      .title-w { font-family: Inter, system-ui, sans-serif; font-size: 13px; font-weight: 700; fill: #ffffff; }
+      .sub { font-family: Inter, system-ui, sans-serif; font-size: 11px; fill: #475569; }
+      .sub-w { font-family: Inter, system-ui, sans-serif; font-size: 11px; fill: #cbd5e1; }
+      .badge { font-family: monospace; font-size: 10px; font-weight: 700; fill: #0f766e; }
+      .arrow { stroke: #64748b; stroke-width: 2; fill: none; marker-end: url(#arrowhead); }
+    </style>
+    <marker id="arrowhead" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#64748b"/>
+    </marker>
+  </defs>
+  <rect class="bg" width="880" height="300" rx="12"/>
+  <text x="28" y="34" class="title" font-size="14">END-TO-END SAP STOCK &amp; SCM ALLOCATION AUTOMATION ARCHITECTURE</text>
+  <text x="28" y="52" class="sub">Automated Ingestion • Duplicate &amp; Status Triage • Structured .xlsx Extraction • SAP STO Upload (ZMEE013UN)</text>
+
+  <!-- Phase 1 -->
+  <rect x="28" y="76" width="185" height="145" class="box"/>
+  <text x="44" y="100" class="badge">PHASE 01 · INGESTION</text>
+  <text x="44" y="122" class="title">Outlook &amp; SAP Feed</text>
+  <text x="44" y="142" class="sub">• Real-time mail scan</text>
+  <text x="44" y="160" class="sub">• Unique Email ID tag</text>
+  <text x="44" y="178" class="sub">• Multi-workbook safe</text>
+  <text x="44" y="196" class="sub">• Ignores signature noise</text>
+
+  <line x1="213" y1="148" x2="241" y2="148" class="arrow"/>
+
+  <!-- Phase 2 -->
+  <rect x="245" y="76" width="185" height="145" class="box-teal"/>
+  <text x="261" y="100" class="badge">PHASE 02 · TRIAGE</text>
+  <text x="261" y="122" class="title">Validation &amp; Dry-Run</text>
+  <text x="261" y="142" class="sub">• Duplicate ID guard</text>
+  <text x="261" y="160" class="sub">• VALID / REVIEW / INVALID</text>
+  <text x="261" y="178" class="sub">• Read/Unread preserved</text>
+  <text x="261" y="196" class="sub">• --dry-run safety layer</text>
+
+  <line x1="430" y1="148" x2="458" y2="148" class="arrow"/>
+
+  <!-- Phase 3 -->
+  <rect x="462" y="76" width="185" height="145" class="box"/>
+  <text x="478" y="100" class="badge">PHASE 03 · EXTRACTION</text>
+  <text x="478" y="122" class="title">AllocationRecord</text>
+  <text x="478" y="142" class="sub">• Store | Item | Qty blocks</text>
+  <text x="478" y="160" class="sub">• SLOC 1005 vs 1001 check</text>
+  <text x="478" y="178" class="sub">• Routing &amp; Region verify</text>
+  <text x="478" y="196" class="sub">• SAP ZMEE013UN format</text>
+
+  <line x1="647" y1="148" x2="675" y2="148" class="arrow"/>
+
+  <!-- Phase 4 -->
+  <rect x="679" y="76" width="173" height="145" class="box-accent"/>
+  <text x="695" y="100" class="badge" style="fill:#5eead4">PHASE 04 · OUTPUT</text>
+  <text x="695" y="122" class="title-w">SAP STO &amp; Labeling</text>
+  <text x="695" y="142" class="sub-w">• STO IC / CC generation</text>
+  <text x="695" y="160" class="sub-w">• SCM Bot - Scraped</text>
+  <text x="695" y="178" class="sub-w">• SCM Bot - Review</text>
+  <text x="695" y="196" class="sub-w">• 87/87 QA Tests Passed</text>
+
+  <!-- Bottom KPI Bar -->
+  <rect x="28" y="240" width="824" height="40" rx="8" fill="#e2e8f0"/>
+  <text x="48" y="264" class="title" font-size="12">VERIFIED QA METRICS:  87 / 87 Regression Scenarios Passed (100%)   |   0 Duplicate STO Allocations   |   Full Email-to-SAP Audit Trail</text>
+</svg>
